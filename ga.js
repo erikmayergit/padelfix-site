@@ -14,7 +14,7 @@
   window.gtag = gtag;
   gtag('js', new Date());
   gtag('config', ID, { allow_google_signals: false, allow_ad_personalization_signals: false });
-  // A tap on a store button, so we can see which page sends people to the App Store or Google Play.
+  // A tap on a store button, so we can see which page sends people to the App Store.
   document.addEventListener('click', function (e) {
     var a = e.target && e.target.closest ? e.target.closest('a[href]') : null;
     if (!a) return;
