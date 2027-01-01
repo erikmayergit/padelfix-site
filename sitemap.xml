@@ -1,7 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>https://padelfix.app/</loc></url>
-<url><loc>https://padelfix.app/support.html</loc></url>
-<url><loc>https://padelfix.app/privacy.html</loc></url>
-<url><loc>https://padelfix.app/terms.html</loc></url>
+<url><loc>https://padelfix.app/</loc><lastmod>2027-01-01</lastmod></url>
+<url><loc>https://padelfix.app/support.html</loc><lastmod>2027-01-01</lastmod></url>
+<url><loc>https://padelfix.app/privacy.html</loc><lastmod>2027-01-01</lastmod></url>
+<url><loc>https://padelfix.app/terms.html</loc><lastmod>2026-12-31</lastmod></url>
+<url><loc>https://padelfix.app/blog/</loc><lastmod>2027-01-01</lastmod></url>
+<url><loc>https://padelfix.app/blog/padel-positioning/</loc><lastmod>2027-01-01</lastmod></url>
+<url><loc>https://padelfix.app/use-cases/padel-positioning/</loc><lastmod>2027-01-01</lastmod></url>
 </urlset>
